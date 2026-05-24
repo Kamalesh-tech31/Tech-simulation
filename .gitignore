@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python cache files
+_pycache_/
+
+# VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python compiled files
+*.pyc
